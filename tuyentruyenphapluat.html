@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#063c29"><title>Tuyên truyền pháp luật – Ban CHQS phường Cao Xanh</title>
+<style>
+*{box-sizing:border-box}
+:root{--green:#063c29;--deep:#032b1d;--gold:#f4d17b;--ink:#173c2b;--muted:#587064;--line:#d5e4d8}
+html,body{margin:0;min-height:100%;font-family:Arial,"Segoe UI",Tahoma,sans-serif;color:var(--ink)}
+body{background:linear-gradient(140deg,#edf4e9,#f8faf5 68%);min-height:100vh;display:flex;flex-direction:column}
+a{text-decoration:none;color:inherit}
+button{font:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid #c99128;outline-offset:4px}
+[hidden]{display:none!important}
+.shell{width:min(1180px,calc(100% - 36px));margin:0 auto}
+.topbar{background:linear-gradient(110deg,#003b27,#095d3d);border-bottom:3px solid #f2cf73;color:#fff;box-shadow:0 3px 12px #13372225}
+.topbar .shell{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 0}
+.brand{line-height:1.25}
+.brand small{display:block;font-size:clamp(11px,1.2vw,15px);font-weight:bold;color:#ffe7a0}
+.brand strong{display:block;font-size:clamp(15px,1.65vw,21px);font-weight:800;margin-top:4px}
+.home-link{flex:none;display:inline-flex;align-items:center;gap:8px;border:1px solid #e9cd83;border-radius:9px;padding:11px 16px;color:#fef5d4;font-weight:700;font-size:14px;background:#ffffff10}
+.home-link:hover{background:#ffffff26}
+main{flex:1;padding:30px 0 42px}
+.hero{display:grid;grid-template-columns:1fr 230px;gap:24px;align-items:center;min-height:235px;border-radius:20px;overflow:hidden;padding:30px 35px;background:radial-gradient(ellipse at 92% 0%,#198347,#06482f 53%,#003524);border:1px solid #336b44;box-shadow:0 9px 24px #0c321f25;color:white;position:relative}
+.hero-content{position:relative}
+.hero .date{color:#ffe18b;font-size:15px;font-weight:800;letter-spacing:.025em;margin-bottom:10px}
+.hero h1{font-size:clamp(32px,4.2vw,53px);margin:0 0 16px;line-height:1.09;font-weight:900}
+.hero p{font-size:clamp(15px,1.65vw,19px);line-height:1.6;margin:0;color:#edf9e9}
+.hero .tradition{color:#ffe49d;font-size:clamp(16px,1.9vw,23px);font-weight:bold;line-height:1.5;margin-top:15px}
+.hero-figure{margin:0;text-align:center;align-self:center}
+.hero-figure img{width:100%;max-width:220px;aspect-ratio:1;object-fit:contain;display:block;margin:auto;border:2px solid #e8cc78;border-radius:14px;background:#174d2c}
+.hero-figure figcaption{font-size:11px;color:#d8e7d6;margin-top:6px}
+.section-title{margin:27px 0 15px;font-size:23px;color:#10452d}
+.menu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.menu-card{position:relative;text-align:left;display:flex;flex-direction:column;gap:12px;min-height:145px;padding:19px 17px;border:1px solid #d0e1d2;background:white;color:#133d28;border-radius:14px;box-shadow:0 4px 13px #1234200c;transition:transform .2s,background .2s,border .2s}
+.menu-card:hover{transform:translateY(-3px);border-color:#56985c;box-shadow:0 6px 15px #133b2020}
+.menu-card[aria-expanded="true"]{border:2px solid #ceaa56;background:#fdf8e8;box-shadow:0 3px 10px #c09a3028}
+.menu-card .symbol{display:grid;place-items:center;flex:none;width:43px;height:43px;border-radius:12px;color:#fff5d9;font-size:25px;font-weight:800;background:linear-gradient(125deg,#147047,#06472d)}
+.menu-card:nth-child(2) .symbol{background:linear-gradient(125deg,#a44b21,#7f2917)}
+.menu-card:nth-child(3) .symbol{background:linear-gradient(125deg,#225f9d,#144779)}
+.menu-card:nth-child(4) .symbol{background:linear-gradient(125deg,#977132,#754e16)}
+.menu-card strong{font-size:clamp(17px,1.8vw,21px);line-height:1.25;margin-right:16px}
+.menu-card .open-label{font-size:13px;font-weight:700;color:#567063;display:flex;justify-content:space-between;align-items:center}
+.arrow{font-size:22px;line-height:1;color:#2f7850}
+.panel{margin-top:24px;border:1px solid #cfdfd2;border-radius:17px;background:#fff;box-shadow:0 7px 23px #13322110;overflow:hidden}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:15px;background:linear-gradient(100deg,#075033,#0a6940);padding:18px 23px;color:#fff;border-bottom:3px solid #efce77}
+.panel-head h2{margin:0;font-size:clamp(22px,2.7vw,30px);line-height:1.2}
+.close-panel{background:#ffffff15;border:1px solid #ffffff55;border-radius:8px;color:#fff;font-weight:700;padding:9px 12px;white-space:nowrap}
+.close-panel:hover{background:#ffffff30}
+.panel-body{padding:clamp(19px,3vw,31px)}
+.lead{font-size:17px;line-height:1.8;color:#254c37;margin:0 0 20px}
+.panel p{line-height:1.8}
+.timeline{position:relative;margin:24px 0 0;display:flex;flex-direction:column;gap:19px}
+.timeline:before{content:"";position:absolute;top:15px;bottom:14px;left:9px;width:2px;background:#c8dccc}
+.event{display:grid;grid-template-columns:20px 1fr;gap:16px;position:relative}
+.event-dot{z-index:1;margin-top:9px;height:19px;width:19px;border-radius:50%;border:4px solid white;box-shadow:0 0 0 2px #1b7949;background:#1b7949}
+.event-body{padding:16px 19px;border:1px solid #dce8dc;border-radius:11px;background:#f8fbf7}
+.event time{display:block;color:#9b6718;font-size:14px;font-weight:800;margin-bottom:6px}
+.event h3{font-size:19px;margin:0 0 8px;color:#124c32}
+.event p{margin:0;color:#425c4a;font-size:15px;line-height:1.72}
+.feature-note{margin:23px 0 0;background:#fff7e2;border-left:4px solid #c7953e;padding:14px 16px;border-radius:0 10px 10px 0;line-height:1.7;color:#634c22}
+.period{display:grid;grid-template-columns:138px 1fr;gap:18px;padding:18px 0;border-bottom:1px solid #e3ebe1}
+.period:last-child{border-bottom:none}
+.period-year{color:#fff;background:linear-gradient(135deg,#106244,#034328);padding:16px;border-radius:11px;font-weight:800;text-align:center;line-height:1.28;align-self:start}
+.period h3{margin:0 0 8px;color:#114b32;font-size:20px}
+.period p{margin:0;color:#425d4d}
+.awards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:20px}
+.award{text-align:center;border:1px solid #e5d4aa;background:#fffcf2;border-radius:12px;padding:20px 13px}
+.award strong{display:block;color:#93681b;font-size:clamp(20px,3vw,32px);margin-bottom:8px}
+.award span{font-size:14px;line-height:1.5}
+.task-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.task{border:1px solid #dce6db;border-radius:12px;padding:19px;background:#f7faf6}
+.task h3{margin:0 0 8px;font-size:18px;color:#105034}
+.task p{margin:0;font-size:15px;color:#43604d}
+.leadership{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.leader{border:1px solid #d8e5d9;border-radius:13px;background:#f7faf6;display:flex;align-items:flex-start;gap:14px;padding:19px}
+.leader.major{border-color:#c6a954;background:#fffbef}
+.rank{display:grid;place-items:center;width:46px;height:46px;border-radius:10px;flex:none;background:#09613a;color:#ffe18a;font-size:24px}
+.leader.major .rank{background:#a92b24}
+.rank-label{font-size:12px;color:#9b6e27;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.leader h3{font-size:20px;line-height:1.15;margin:5px 0;color:#123c29}
+.leader p{font-size:14px;line-height:1.5;margin:0;color:#536b5a}
+.updated{margin:0 0 19px;font-size:13px;line-height:1.55;color:#526d5c}
+.foot{margin-top:auto;background:#063c29;color:#eff6e8;text-align:center;border-top:3px solid #f1cc70;padding:17px 14px;font-size:13px;line-height:1.6}
+@media(max-width:900px){.menu{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1fr 170px;padding:28px 24px;gap:15px}.hero-figure img{max-width:170px}}
+@media(max-width:600px){.shell{width:calc(100% - 24px)}.topbar .shell{min-height:76px;gap:10px;padding:12px 0}.home-link{padding:10px 9px;font-size:12px}.brand small{font-size:10px}.brand strong{font-size:13px}.hero{grid-template-columns:1fr;gap:18px;padding:23px 18px}.hero-figure{display:none}.hero h1{font-size:32px}main{padding:18px 0 30px}.menu{gap:10px}.menu-card{padding:14px 10px;min-height:126px}.menu-card strong{font-size:16px}.menu-card .symbol{width:37px;height:37px;font-size:21px}.panel-head{padding:14px;gap:8px}.panel-head h2{font-size:20px}.close-panel{font-size:12px;padding:8px}.period{grid-template-columns:1fr;gap:10px}.period-year{width:max-content;padding:8px 14px}.awards{grid-template-columns:1fr}.task-grid,.leadership{grid-template-columns:1fr}.leader{padding:14px}.leader h3{font-size:18px}.event{gap:10px}.event-body{padding:13px}.section-title{font-size:21px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Tiêu đề nhỏ gọn; không sử dụng ảnh minh họa. */
+.hero{grid-template-columns:1fr;min-height:0;padding:22px 30px;gap:0}
+.hero h1{font-size:clamp(22px,2.5vw,32px);line-height:1.25;margin:0 0 10px}
+.hero .tradition{font-size:clamp(16px,1.8vw,20px);margin-top:10px}
+.hero p{font-size:16px;line-height:1.6}
+.hero .date{font-size:14px}
+.panel{scroll-margin-top:16px}
+.panel-body h3{line-height:1.4}
+.legal-base{padding:15px 18px;margin:0 0 20px;background:#fff9e9;border:1px solid #e7d5ae;border-radius:12px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;line-height:1.6}
+.legal-base strong{display:block;color:#74521a}
+.doc-link{display:inline-flex;align-items:center;gap:6px;padding:9px 12px;background:#095238;color:#fff;border-radius:8px;font-weight:700;font-size:14px}
+.doc-link:hover{background:#16764f}
+.legal-group{margin:0 0 14px;border:1px solid #dbe7db;border-radius:12px;background:#f8fbf7;padding:18px 20px}
+.legal-group h3{margin:0 0 8px;font-size:19px;color:#124c32}
+.legal-group p{margin:0;color:#3b5545}
+.legal-group ul{margin:8px 0 0;padding-left:22px;color:#3b5545;line-height:1.8}
+.legal-group li+li{margin-top:6px}
+.context{font-size:13px;color:#6b785e;font-weight:bold;margin-bottom:5px}
+.qa{border:1px solid #dbe6db;border-radius:10px;padding:15px 17px;background:white;margin:9px 0}
+.qa strong{color:#104c32}
+.qa p{margin:7px 0 0;color:#40594a}
+@media(max-width:600px){.hero{padding:20px 18px}.hero h1{font-size:22px}.hero p{font-size:14px}.hero .date{font-size:12px}.legal-group{padding:14px}.legal-group h3{font-size:17px}}
+</style></head><body>
+<header class="topbar">
+  <div class="shell">
+    <div class="brand">
+      <small>BỘ CHỈ HUY QUÂN SỰ THÀNH PHỐ QUẢNG NINH</small>
+      <strong>BAN CHỈ HUY QUÂN SỰ PHƯỜNG CAO XANH</strong>
+    </div>
+    <a class="home-link" href="index.html"><span aria-hidden="true">←</span> Trang chủ</a>
+  </div>
+</header>
+
+
+<main class="shell">
+<section class="hero" aria-labelledby="hero-title"><div class="hero-content">
+
+<h1 id="hero-title">TUYÊN TRUYỀN PHÁP LUẬT</h1><p>Tìm hiểu quy định pháp luật về quân sự, quốc phòng; quyền, nghĩa vụ và chế độ chính sách của công dân.</p>
+
+</div></section>
+<h2 class="section-title" id="menu-title">Tìm hiểu pháp luật</h2>
+<nav class="menu" aria-labelledby="menu-title">
+<button type="button" class="menu-card" data-target="nghia-vu-quan-su" aria-expanded="false" aria-controls="nghia-vu-quan-su">
+<span class="symbol" aria-hidden="true">✓</span><strong>Nghĩa vụ quân sự</strong><span class="open-label">Xem nội dung <span class="arrow" aria-hidden="true">›</span></span>
+</button>
+<button type="button" class="menu-card" data-target="dan-quan-tu-ve" aria-expanded="false" aria-controls="dan-quan-tu-ve">
+<span class="symbol" aria-hidden="true">★</span><strong>Dân quân tự vệ</strong><span class="open-label">Xem nội dung <span class="arrow" aria-hidden="true">›</span></span>
+</button>
+<button type="button" class="menu-card" data-target="du-bi-dong-vien" aria-expanded="false" aria-controls="du-bi-dong-vien">
+<span class="symbol" aria-hidden="true">✦</span><strong>Dự bị động viên</strong><span class="open-label">Xem nội dung <span class="arrow" aria-hidden="true">›</span></span>
+</button>
+<button type="button" class="menu-card" data-target="quoc-phong" aria-expanded="false" aria-controls="quoc-phong">
+<span class="symbol" aria-hidden="true">⚖</span><strong>Quốc phòng và công dân</strong><span class="open-label">Xem nội dung <span class="arrow" aria-hidden="true">›</span></span>
+</button>
+</nav>
+<section class="panel" id="nghia-vu-quan-su" hidden aria-labelledby="nghia-vu-quan-su-title">
+<header class="panel-head"><h2 id="nghia-vu-quan-su-title" tabindex="-1">Nghĩa vụ quân sự</h2><button class="close-panel" type="button">← Quay lại các mục</button></header>
+<div class="panel-body"><div class="legal-base"><div><strong>Luật Nghĩa vụ quân sự</strong>Văn bản hợp nhất số 133/2026/VBHN-LQ-VPQH ngày 18/09/2026</div><a class="doc-link" href="https://vanban.chinhphu.vn/?docid=219575&amp;pageid=27160" target="_blank" rel="noopener noreferrer">Xem văn bản chính thức ↗</a></div><article class="legal-group"><div class="context">Điều 12</div><h3>Đăng ký nghĩa vụ quân sự</h3><p>Công dân nam thuộc diện đăng ký nghĩa vụ quân sự từ đủ 17 tuổi. Công dân nữ từ đủ 18 tuổi có ngành, nghề chuyên môn phù hợp với yêu cầu của Quân đội nhân dân thuộc diện đăng ký theo quy định. Khi có thông báo, công dân liên hệ cơ quan quân sự cấp xã để được hướng dẫn đăng ký và cập nhật thông tin.</p></article><article class="legal-group"><div class="context">Điều 30</div><h3>Độ tuổi gọi nhập ngũ</h3><p>Công dân thuộc độ tuổi gọi nhập ngũ từ đủ 18 đến hết 25 tuổi. Người từng được tạm hoãn vì học trình độ cao đẳng hoặc đại học thuộc trường hợp luật quy định có thể được gọi đến hết 27 tuổi.</p></article><article class="legal-group"><div class="context">Điều 31</div><h3>Tiêu chuẩn gọi nhập ngũ</h3><p>Việc tuyển chọn căn cứ vào lý lịch, việc chấp hành chủ trương, pháp luật, tình trạng sức khỏe và trình độ văn hóa theo quy định. Công dân được thông báo khám sức khỏe phải thực hiện đúng yêu cầu; kết luận đủ hay không đủ sức khỏe do cơ quan có thẩm quyền xác định.</p></article><article class="legal-group"><div class="context">Điều 41</div><h3>Tạm hoãn hoặc miễn gọi nhập ngũ</h3><p>Một số trường hợp được xem xét tạm hoãn gồm chưa đạt yêu cầu sức khỏe, đang học phổ thông hoặc học chính quy trong thời gian một khóa đào tạo theo luật, có hoàn cảnh gia đình đặc biệt thuộc diện luật định, hoặc đang làm dân quân thường trực. Diện miễn gọi nhập ngũ được quy định riêng tại khoản 2 Điều 41. Tạm hoãn không đồng nghĩa với miễn; sau khi không còn lý do tạm hoãn, công dân vẫn có thể được gọi nếu còn đủ điều kiện.</p></article><article class="legal-group"><div class="context">Điều 21 và Điều 50</div><h3>Thời hạn phục vụ và chế độ chính sách</h3><p>Thời hạn phục vụ tại ngũ trong thời bình của hạ sĩ quan, binh sĩ là 24 tháng; chỉ được kéo dài trong những trường hợp và giới hạn theo luật. Quân nhân tại ngũ, thân nhân và người xuất ngũ được hưởng các chế độ tương ứng với điều kiện của từng đối tượng. Khi xuất ngũ, công dân cần lưu giữ quyết định và hồ sơ liên quan để thực hiện thủ tục hưởng chính sách.</p></article><h3>Hỏi đáp thường gặp</h3><div class="qa"><strong>Đang học đại học có đương nhiên được miễn nhập ngũ không?</strong><p>Không. Nếu đáp ứng điều kiện tại Điều 41, công dân thuộc diện được xem xét tạm hoãn chứ không phải được miễn. Cần nộp giấy tờ chứng minh và chờ quyết định của cơ quan có thẩm quyền.</p></div><div class="qa"><strong>Có bệnh lý hoặc hoàn cảnh gia đình khó khăn thì làm gì?</strong><p>Chủ động thông báo với Ban CHQS phường, chuẩn bị tài liệu chứng minh để được hướng dẫn. Không tự ý bỏ đăng ký, khám sức khỏe hoặc không chấp hành quyết định hợp pháp.</p></div></div></section><section class="panel" id="dan-quan-tu-ve" hidden aria-labelledby="dan-quan-tu-ve-title">
+<header class="panel-head"><h2 id="dan-quan-tu-ve-title" tabindex="-1">Dân quân tự vệ</h2><button class="close-panel" type="button">← Quay lại các mục</button></header>
+<div class="panel-body"><div class="legal-base"><div><strong>Luật Dân quân tự vệ</strong>Văn bản hợp nhất số 139/2026/VBHN-LQ-VPQH ngày 21/09/2026</div><a class="doc-link" href="https://vanban.chinhphu.vn/?docid=219579&amp;pageid=27160" target="_blank" rel="noopener noreferrer">Xem văn bản chính thức ↗</a></div><article class="legal-group"><div class="context">Điều 2 và Điều 3</div><h3>Dân quân tự vệ là gì?</h3><p>Dân quân tự vệ là một thành phần của lực lượng vũ trang nhân dân, được tổ chức tại địa phương, cơ quan và tổ chức. Công dân tham gia theo quy định, gắn việc thực hiện nhiệm vụ quốc phòng với lao động, học tập và sinh hoạt tại cơ sở.</p></article><article class="legal-group"><div class="context">Điều 8</div><h3>Độ tuổi tham gia trong thời bình</h3><ul><li>Nam: đủ 18 tuổi đến hết 45 tuổi.</li><li>Nữ: đủ 18 tuổi đến hết 40 tuổi.</li><li>Nếu tình nguyện và đáp ứng quy định, thời gian tham gia có thể kéo dài đến hết 50 tuổi với nam, hết 45 tuổi với nữ.</li></ul></article><article class="legal-group"><div class="context">Điều 8</div><h3>Thời hạn thực hiện nghĩa vụ</h3><p>Thông thường, dân quân tự vệ thuộc các thành phần không thường trực thực hiện nghĩa vụ 4 năm; dân quân thường trực 2 năm. Việc kéo dài thời hạn phải theo yêu cầu nhiệm vụ, điều kiện và thẩm quyền được luật quy định.</p></article><article class="legal-group"><div class="context">Luật Dân quân tự vệ</div><h3>Nhiệm vụ, trách nhiệm và chế độ</h3><p>Tham gia huấn luyện, chấp hành quy định của tổ chức; phối hợp giữ gìn an ninh, trật tự, phòng chống thiên tai, cứu nạn và thực hiện các nhiệm vụ theo phân công hợp pháp. Chế độ trợ cấp, bảo đảm khi làm nhiệm vụ và các chính sách khác được áp dụng theo đối tượng, thời gian, điều kiện thực tế.</p></article><h3>Hỏi đáp thường gặp</h3><div class="qa"><strong>Đang đi làm có phải nghỉ việc để đăng ký dân quân tự vệ?</strong><p>Không nên tự ý nghỉ việc. Hãy liên hệ cơ quan quân sự địa phương hoặc cơ quan, tổ chức nơi làm việc để được hướng dẫn đúng diện đăng ký và tổ chức thực hiện.</p></div><div class="qa"><strong>Khi làm nhiệm vụ bị ốm đau, tai nạn thì có được giải quyết chế độ?</strong><p>Tùy trường hợp, người tham gia có thể được hưởng chế độ theo luật và văn bản hướng dẫn. Báo cáo ngay với người phụ trách, lưu giữ hồ sơ y tế và giấy tờ liên quan để được xem xét.</p></div></div></section><section class="panel" id="du-bi-dong-vien" hidden aria-labelledby="du-bi-dong-vien-title">
+<header class="panel-head"><h2 id="du-bi-dong-vien-title" tabindex="-1">Dự bị động viên</h2><button class="close-panel" type="button">← Quay lại các mục</button></header>
+<div class="panel-body"><div class="legal-base"><div><strong>Luật Lực lượng dự bị động viên</strong>Văn bản hợp nhất số 127/2026/VBHN-LQ-VPQH ngày 17/09/2026</div><a class="doc-link" href="https://vanban.chinhphu.vn/?docid=219844&amp;pageid=27160" target="_blank" rel="noopener noreferrer">Xem văn bản chính thức ↗</a></div><article class="legal-group"><div class="context">Luật Lực lượng dự bị động viên</div><h3>Thành phần lực lượng dự bị động viên</h3><p>Lực lượng dự bị động viên gồm quân nhân dự bị và phương tiện kỹ thuật dự bị được đăng ký, quản lý, sắp xếp theo pháp luật. Việc tham gia thực hiện theo đối tượng, tiêu chuẩn và quyết định của cơ quan có thẩm quyền.</p></article><article class="legal-group"><div class="context">Luật Lực lượng dự bị động viên và Luật Nghĩa vụ quân sự</div><h3>Đăng ký, quản lý và cập nhật thông tin</h3><p>Người xuất ngũ và người thuộc diện đăng ký quân nhân dự bị cần thực hiện thủ tục theo quy định. Khi thay đổi thông tin liên quan như nơi cư trú hoặc nơi làm việc, cần liên hệ cơ quan quản lý để được hướng dẫn cập nhật hồ sơ đúng quy định.</p></article><article class="legal-group"><div class="context">Luật Lực lượng dự bị động viên</div><h3>Tham gia huấn luyện và thực hiện nhiệm vụ</h3><p>Quân nhân dự bị chấp hành quyết định hợp pháp của cơ quan có thẩm quyền. Trường hợp có lý do sức khỏe, hoàn cảnh hoặc trở ngại khách quan, cần thông báo, nộp giấy tờ có liên quan để được xem xét; không tự ý bỏ thực hiện nghĩa vụ.</p></article><article class="legal-group"><div class="context">Luật Lực lượng dự bị động viên</div><h3>Chế độ, chính sách</h3><p>Quân nhân dự bị và các đối tượng liên quan được hưởng chế độ theo thời gian, tính chất nhiệm vụ, tình trạng việc làm và các điều kiện do pháp luật quy định. Hồ sơ xác nhận tham gia nhiệm vụ, giấy tờ chi trả và tài liệu y tế là những căn cứ cần lưu giữ để đề nghị giải quyết chế độ.</p></article><h3>Hỏi đáp thường gặp</h3><div class="qa"><strong>Xuất ngũ về địa phương cần làm gì?</strong><p>Liên hệ Ban CHQS nơi cư trú để được hướng dẫn đăng ký phục vụ trong ngạch dự bị và thực hiện các thủ tục liên quan; mang theo giấy tờ xuất ngũ khi cần.</p></div><div class="qa"><strong>Chuyển nơi cư trú thì có cần thông báo không?</strong><p>Cần chủ động liên hệ cơ quan quân sự quản lý để thực hiện thủ tục cập nhật hoặc chuyển đăng ký theo quy định hiện hành.</p></div></div></section><section class="panel" id="quoc-phong" hidden aria-labelledby="quoc-phong-title">
+<header class="panel-head"><h2 id="quoc-phong-title" tabindex="-1">Quốc phòng và nghĩa vụ công dân</h2><button class="close-panel" type="button">← Quay lại các mục</button></header>
+<div class="panel-body"><div class="legal-base"><div><strong>Luật Quốc phòng</strong>Văn bản hợp nhất số 147/2026/VBHN-LQ-VPQH ngày 23/09/2026</div><a class="doc-link" href="https://vanban.chinhphu.vn/?docid=219861&amp;pageid=27160" target="_blank" rel="noopener noreferrer">Xem văn bản chính thức ↗</a></div><article class="legal-group"><div class="context">Điều 5</div><h3>Quyền và nghĩa vụ của công dân</h3><p>Công dân có trách nhiệm đối với sự nghiệp bảo vệ Tổ quốc, thực hiện các nghĩa vụ quân sự và quốc phòng theo luật. Đồng thời, công dân có quyền được tiếp cận kiến thức về quốc phòng, an ninh, pháp luật và các kỹ năng phòng thủ dân sự phù hợp.</p></article><article class="legal-group"><div class="context">Luật Quốc phòng</div><h3>Tham gia xây dựng nền quốc phòng toàn dân</h3><p>Thực hiện tốt pháp luật tại nơi sinh sống, học tập và làm việc; tham gia tuyên truyền, các hoạt động cộng đồng, bảo vệ tài sản công; phối hợp với cơ quan chức năng khi được yêu cầu hợp pháp.</p></article><article class="legal-group"><div class="context">Quy tắc thực hành</div><h3>Bảo vệ thông tin và sử dụng mạng xã hội có trách nhiệm</h3><p>Kiểm chứng thông tin trước khi chia sẻ; không công khai tài liệu thuộc phạm vi bí mật nhà nước, thông tin cá nhân của người khác hoặc nội dung gây hiểu nhầm. Nếu nhận được tin nhắn mạo danh cơ quan quân sự yêu cầu cung cấp dữ liệu hoặc chuyển tiền, hãy xác minh qua kênh chính thức.</p></article><article class="legal-group"><div class="context">Hướng dẫn thực hiện</div><h3>Liên hệ giải đáp chế độ, chính sách</h3><p>Công dân có vướng mắc nên chuẩn bị giấy tờ liên quan, nêu rõ nội dung cần giải đáp và liên hệ Ban CHQS phường. Có thể dùng chức năng đăng ký lịch hẹn hoặc gửi ý kiến tại trang chủ. Không gửi giấy tờ nhạy cảm qua kênh không được xác nhận.</p></article><h3>Hỏi đáp thường gặp</h3><div class="qa"><strong>Được hướng dẫn về quốc phòng và an ninh không?</strong><p>Có. Pháp luật ghi nhận quyền được phổ biến và giáo dục kiến thức quốc phòng, an ninh. Công dân có thể liên hệ cơ quan có thẩm quyền để tìm hiểu các chương trình phù hợp.</p></div><p class="feature-note">Nội dung dùng để phổ biến, tìm hiểu pháp luật. Đối với từng hồ sơ, chế độ hoặc trường hợp cụ thể, cần đối chiếu văn bản có hiệu lực tại thời điểm giải quyết và hướng dẫn của cơ quan có thẩm quyền.</p></div></section>
+<noscript><p>Vui lòng bật JavaScript để mở từng mục nội dung.</p></noscript>
+</main>
+<footer class="foot">BAN CHỈ HUY QUÂN SỰ PHƯỜNG CAO XANH<br>Vì Nhân dân phục vụ</footer>
+<script>
+const buttons=Array.from(document.querySelectorAll('.menu-card'));
+const panels=Array.from(document.querySelectorAll('.panel'));
+const menu=document.querySelector('.menu');
+let current=null;
+function closeAll(){
+  panels.forEach(p=>p.hidden=true);
+  buttons.forEach(b=>b.setAttribute('aria-expanded','false'));
+  current=null;
+}
+function openPanel(id,scroll=true){
+  const target=document.getElementById(id);
+  const button=buttons.find(b=>b.dataset.target===id);
+  if(!target||!button)return;
+  closeAll();
+  target.hidden=false;
+  button.setAttribute('aria-expanded','true');
+  current=id;
+  if(scroll){
+    target.querySelector('h2').focus({preventScroll:true});
+    target.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+}
+buttons.forEach(b=>b.addEventListener('click',()=>{
+  const id=b.dataset.target;
+  if(current===id){
+    closeAll();
+    b.focus();
+  }else{
+    openPanel(id);
+  }
+}));
+document.querySelectorAll('.close-panel').forEach(b=>b.addEventListener('click',()=>{
+  const former=buttons.find(x=>x.dataset.target===current);
+  closeAll();
+  if(former)former.focus({preventScroll:true});
+  menu.scrollIntoView({behavior:'smooth',block:'start'});
+}));
+</script>
+</body>
+</html>
