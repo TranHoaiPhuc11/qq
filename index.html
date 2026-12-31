@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -386,8 +386,59 @@ a:focus-visible{outline:3px solid #fff;outline-offset:4px}
   .footer-motto{order:-1;width:100%;font-size:22px}
   .footer-motto img{max-width:220px;height:auto}
   .date-line,.status{font-size:9px}
+}@media (max-width:760px){
+
+  .page{
+    min-height:0!important;
+    height:auto!important;
+  }
+
+  .footer{
+    margin-top:0!important;
+  }
+
+  .quickbar{
+    flex:0 0 auto!important;
+  }
 }
-</style>
+/* Ba ô chức năng nằm cùng một hàng trên điện thoại */
+@media(max-width:760px){
+
+  .quickbar{
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:6px!important;
+    padding:8px!important;
+  }
+
+  .quick{
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:center!important;
+    justify-content:flex-start!important;
+    text-align:center!important;
+    padding:7px 4px!important;
+    min-height:95px!important;
+    border-radius:10px!important;
+    gap:5px!important;
+  }
+
+  .quick img{
+    width:38px!important;
+    height:38px!important;
+    object-fit:contain!important;
+  }
+
+  .quick h3{
+    width:100%!important;
+    font-size:clamp(8px,2.4vw,11px)!important;
+    line-height:1.3!important;
+    text-align:center!important;
+  }
+
+  .quick-arrow{
+    display:none!important;
+  }
+}</style>
 <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet"></head>
 <body>
 <div class="page">
